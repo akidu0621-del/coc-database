@@ -1951,7 +1951,7 @@
             </div>
 
             <!-- ② 月間カレンダービュー -->
-            <div id="calendarViewContainer" class="hidden p-3 sm:p-5">
+            <div id="calendarViewContainer" class="p-3 sm:p-5 hidden">
                 <!-- 曜日ヘッダー -->
                 <div class="grid grid-cols-7 gap-1 sm:gap-2 mb-2 text-center text-xs font-bold">
                 <div class="py-2 rounded-lg bg-rose-50/80 text-rose-600">日</div>
@@ -1963,7 +1963,829 @@
                 <div class="py-2 rounded-lg bg-blue-50/80 text-blue-600">土</div>
                 </div>
                 <!-- 日付グリッド -->
-                <div id="calendarGrid" class="grid grid-cols-7 gap-1 sm:gap-2"><div class="calendar-day bg-slate-50/20 dark:bg-slate-900/20"></div><div class="calendar-day bg-slate-50/20 dark:bg-slate-900/20"></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">1</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">2</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">3</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">4</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">5</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">6</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">7</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">8</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">9</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">10</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">11</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">12</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">13</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">14</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">15</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">16</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">17</span><div class="bday-tag" title="エネペイ・フェルナンディ・ルイス " style="border-left-color: rgb(191, 190, 193);">エネペイ・フェルナンディ・ルイス</div></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">18</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">19</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">20</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">21</span><div class="bday-tag" title="白狼 黄泉" style="border-left-color: rgb(204, 56, 83);">白狼</div><div class="bday-tag" title="厳冬 雲雀" style="border-left-color: rgb(191, 198, 223);">厳冬</div><div class="bday-tag" title="宵月 とばり" style="border-left-color: rgb(78, 78, 78);">宵月</div></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">22</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">23</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">24</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">25</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">26</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">27</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">28</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">29</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">30</span></div><div class="calendar-day border-t border-l border-slate-100 dark:border-slate-800"><span class="font-black text-slate-300 dark:text-slate-600 force-dark-text-muted">31</span><div class="bday-tag" title="黒八鬼 天音" style="border-left-color: rgb(107, 65, 85);">黒八鬼</div></div></div>
+                <div id="calendarGrid" class="grid grid-cols-7 gap-1 sm:gap-2"><div class="cal-cell rounded-xl bg-slate-50/50 border border-slate-100"></div><div class="cal-cell rounded-xl bg-slate-50/50 border border-slate-100"></div>
+            <div data-cal-date="2026-12-01" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">1</span>
+                  <button type="button" data-cal-add-date="2026-12-01" title="この日に予定を追加" aria-label="12月1日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-3-0-p94h" data-tooltip="四季送り / 21時（7日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">四季送り</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 7日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-02" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">2</span>
+                  <button type="button" data-cal-add-date="2026-12-02" title="この日に予定を追加" aria-label="12月2日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-4-0-qll8" data-tooltip="四季送り / 21時（8日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">四季送り</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 8日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-03" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">3</span>
+                  <button type="button" data-cal-add-date="2026-12-03" title="この日に予定を追加" aria-label="12月3日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-5-0-ziag" data-tooltip="四季送り / 21時（9日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">四季送り</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 9日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-04" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">4</span>
+                  <button type="button" data-cal-add-date="2026-12-04" title="この日に予定を追加" aria-label="12月4日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-6-0-dwfr" data-tooltip="ジャンクパーツ・フルセッション！ / 21時（1日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ジャンクパーツ・フルセッション！</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 1日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-05" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-blue-50/35 border-blue-200/70 hover:border-blue-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-blue-600">5</span>
+                  <button type="button" data-cal-add-date="2026-12-05" title="この日に予定を追加" aria-label="12月5日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-7-0-1ag9" data-tooltip="ジャンクパーツ・フルセッション！ / 21時（2日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ジャンクパーツ・フルセッション！</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 2日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-06" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-rose-50/40 border-rose-200/70 hover:border-rose-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-rose-600">6</span>
+                  <button type="button" data-cal-add-date="2026-12-06" title="この日に予定を追加" aria-label="12月6日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-8-0-pqh0" data-tooltip="思考実験展 / 13時" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">思考実験展</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">13時</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-07" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">7</span>
+                  <button type="button" data-cal-add-date="2026-12-07" title="この日に予定を追加" aria-label="12月7日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-08" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">8</span>
+                  <button type="button" data-cal-add-date="2026-12-08" title="この日に予定を追加" aria-label="12月8日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-09" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">9</span>
+                  <button type="button" data-cal-add-date="2026-12-09" title="この日に予定を追加" aria-label="12月9日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-11-0-3sdd" data-tooltip="ディープブルーにキラめいて / 21時（HOアイドル個別導入）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ディープブルーにキラめいて</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 HOアイドル個別導入</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-10" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">10</span>
+                  <button type="button" data-cal-add-date="2026-12-10" title="この日に予定を追加" aria-label="12月10日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-12-0-lcew" data-tooltip="[ｲﾝｾｲﾝ]サルユメ / 21時（2日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">[ｲﾝｾｲﾝ]サルユメ</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 2日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-11" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 bg-indigo-600 text-white">11</span>
+                  <button type="button" data-cal-add-date="2026-12-11" title="この日に予定を追加" aria-label="12月11日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-12" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-slate-200/85 border-slate-400/80 hover:border-slate-500">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-blue-600">12</span>
+                  <button type="button" data-cal-add-date="2026-12-12" title="この日に予定を追加" aria-label="12月12日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  <span class="hidden sm:inline-block max-w-full truncate px-1.5 py-0.5 rounded bg-slate-700 text-slate-100 text-[10px] font-semibold" data-tooltip="集計対象外（黒・グレー）">集計外</span>
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-13" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-rose-50/40 border-rose-200/70 hover:border-rose-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-rose-600">13</span>
+                  <button type="button" data-cal-add-date="2026-12-13" title="この日に予定を追加" aria-label="12月13日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-15-0-racx" data-tooltip="追幕奇譚 / 21時（1日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">追幕奇譚</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 1日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-14" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">14</span>
+                  <button type="button" data-cal-add-date="2026-12-14" title="この日に予定を追加" aria-label="12月14日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-16-0-x7kx" data-tooltip="追幕奇譚 / 21時（2日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">追幕奇譚</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 2日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-15" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">15</span>
+                  <button type="button" data-cal-add-date="2026-12-15" title="この日に予定を追加" aria-label="12月15日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-17-0-o2u3" data-tooltip="追幕奇譚 / 21時（3日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">追幕奇譚</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 3日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-16" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">16</span>
+                  <button type="button" data-cal-add-date="2026-12-16" title="この日に予定を追加" aria-label="12月16日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-18-0-is2i" data-tooltip="ディープブルーにキラめいて / 21時（1日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ディープブルーにキラめいて</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 1日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-17" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">17</span>
+                  <button type="button" data-cal-add-date="2026-12-17" title="この日に予定を追加" aria-label="12月17日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-19-0-12pr" data-tooltip="追幕奇譚 / 21時（予備日）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">追幕奇譚</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 予備日</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-18" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">18</span>
+                  <button type="button" data-cal-add-date="2026-12-18" title="この日に予定を追加" aria-label="12月18日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-20-0-bocq" data-tooltip="ディープブルーにキラめいて / 21時（2日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ディープブルーにキラめいて</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 2日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-19" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-blue-50/35 border-blue-200/70 hover:border-blue-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-blue-600">19</span>
+                  <button type="button" data-cal-add-date="2026-12-19" title="この日に予定を追加" aria-label="12月19日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-21-0-v5y2" data-tooltip="ディープブルーにキラめいて / 13時（3日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ディープブルーにキラめいて</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">13時 3日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-20" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-rose-50/40 border-rose-200/70 hover:border-rose-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-rose-600">20</span>
+                  <button type="button" data-cal-add-date="2026-12-20" title="この日に予定を追加" aria-label="12月20日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-22-0-crbq" data-tooltip="ディープブルーにキラめいて / 13時（4日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ディープブルーにキラめいて</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">13時 4日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-21" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">21</span>
+                  <button type="button" data-cal-add-date="2026-12-21" title="この日に予定を追加" aria-label="12月21日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-22" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">22</span>
+                  <button type="button" data-cal-add-date="2026-12-22" title="この日に予定を追加" aria-label="12月22日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-23" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">23</span>
+                  <button type="button" data-cal-add-date="2026-12-23" title="この日に予定を追加" aria-label="12月23日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-24" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">24</span>
+                  <button type="button" data-cal-add-date="2026-12-24" title="この日に予定を追加" aria-label="12月24日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-25" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">25</span>
+                  <button type="button" data-cal-add-date="2026-12-25" title="この日に予定を追加" aria-label="12月25日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-27-0-a1c2" data-tooltip="Color×Ki11er / 21時（1日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">Color×Ki11er</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 1日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-26" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-blue-50/35 border-blue-200/70 hover:border-blue-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-blue-600">26</span>
+                  <button type="button" data-cal-add-date="2026-12-26" title="この日に予定を追加" aria-label="12月26日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-28-0-p7jt" data-tooltip="Color×Ki11er / 21時（2日目）" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">Color×Ki11er</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">21時 2日目</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-27" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-rose-50/40 border-rose-200/70 hover:border-rose-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-rose-600">27</span>
+                  <button type="button" data-cal-add-date="2026-12-27" title="この日に予定を追加" aria-label="12月27日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              <button type="button" data-cal-event-id="imp-1796986239519-37-29-0-6sgi" data-tooltip="ジュラシック・ファック / 13時" class="w-full text-left px-1.5 py-1 rounded-lg border text-[11px] leading-tight transition hover:brightness-95 bg-slate-100/90 text-slate-700 border-slate-200">
+                <div class="font-bold truncate flex items-center gap-1">
+                  <span class="truncate">ジュラシック・ファック</span>
+                  
+                </div>
+                <div class="text-[10px] opacity-80 truncate">13時</div>
+                
+              </button>
+            
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-slate-400"></span>
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-28" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">28</span>
+                  <button type="button" data-cal-add-date="2026-12-28" title="この日に予定を追加" aria-label="12月28日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-29" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">29</span>
+                  <button type="button" data-cal-add-date="2026-12-29" title="この日に予定を追加" aria-label="12月29日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-30" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">30</span>
+                  <button type="button" data-cal-add-date="2026-12-30" title="この日に予定を追加" aria-label="12月30日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          
+            <div data-cal-date="2026-12-31" class="cal-cell group rounded-xl border p-1.5 sm:p-2 flex flex-col cursor-pointer transition bg-white border-slate-200/80 hover:border-indigo-300">
+              <div class="flex items-start justify-between gap-1 mb-1">
+                <div class="flex items-center gap-1 shrink-0">
+                  <span class="inline-flex items-center justify-center w-6 h-6 rounded-full text-xs font-bold shrink-0 text-slate-700">31</span>
+                  <button type="button" data-cal-add-date="2026-12-31" title="この日に予定を追加" aria-label="12月31日に予定を追加" class="hidden md:inline-flex items-center justify-center w-5 h-5 rounded-md text-slate-400 hover:text-indigo-600 hover:bg-indigo-100/80 opacity-0 group-hover:opacity-100 focus:opacity-100 transition text-xs font-bold">
+                    ＋
+                  </button>
+                </div>
+                <div class="flex flex-col items-end gap-0.5 min-w-0">
+                  
+                </div>
+              </div>
+              <div class="hidden md:flex flex-col gap-1 overflow-hidden">
+                
+              </div>
+              <div class="flex md:hidden flex-wrap items-center gap-1 mt-auto pt-1">
+                
+                
+              </div>
+            </div>
+          <div class="cal-cell rounded-xl bg-slate-50/50 border border-slate-100"></div><div class="cal-cell rounded-xl bg-slate-50/50 border border-slate-100"></div></div>
 
                 <!-- モバイル用：選択日の詳細パネル -->
                 <div id="mobileDayDetail" class="mt-4 pt-4 border-t border-slate-100 md:hidden hidden">
@@ -71973,7 +72795,7 @@ function updateSessionOptions() {
     })();
   </script>
 
-<!-- ▼▼▼ ここから追記（卓予定モーダル保存・列幅固定・登録タグ削除・WEB公開JSON連携・閲覧ロックパッチ・完全版） ▼▼▼ -->
+<!-- ▼▼▼ ここから追記（卓予定モーダル保存・列幅固定・登録タグ削除・WEB公開JSON連携・閲覧ロック・ダークモード対応パッチ・完全版） ▼▼▼ -->
 <style>
   /* 月を切り替えても「日付・曜日・タイトル・開始・備考・操作」の列位置がズレないように固定 */
   #scheduleView table {
@@ -72038,6 +72860,163 @@ function updateSessionOptions() {
     cursor: default !important;
   }
 
+  /* ▼▼▼ ダークモード自動連動（#scheduleView および専用モーダル一式） ▼▼▼ */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-white,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) [class*="bg-white/"] {
+    background-color: #1e293b !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-slate-50,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) [class*="bg-slate-50/"],
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-gray-50 {
+    background-color: #0f172a !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-slate-100,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) [class*="bg-slate-100/"],
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-gray-100 {
+    background-color: #334155 !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-slate-200,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) [class*="bg-slate-200/"] {
+    background-color: #475569 !important;
+  }
+
+  /* 選択中の黒いピルボタン（「すべて (19)」など）をダーク背景でも視認しやすく調整 */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView button.bg-slate-900,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #eventModal button.bg-slate-900 {
+    background-color: #4f46e5 !important;
+    color: #ffffff !important;
+    border-color: #6366f1 !important;
+  }
+
+  /* 表示切替トグル（「一覧表」「カレンダー」）の選択中タブ */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView #viewListBtn.bg-white,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView #viewCalendarBtn.bg-white {
+    background-color: #0f172a !important;
+    color: #a5b4fc !important;
+    border: 1px solid #475569 !important;
+  }
+
+  /* 枠線・区切り線 */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-slate-100, .border-slate-200, .border-slate-300, .border-gray-100, .border-gray-200, .border-gray-300, [class*="border-slate-200/"]) {
+    border-color: #334155 !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.divide-slate-100, .divide-slate-200) > :not([hidden]) ~ :not([hidden]) {
+    border-color: #334155 !important;
+  }
+
+  /* 文字色（インライン背景色付きのカラーチップは除く） */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-slate-900, .text-slate-800, .text-gray-900, .text-gray-800):not([style*="background"]) {
+    color: #f1f5f9 !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-slate-700, .text-gray-700):not([style*="background"]) {
+    color: #e2e8f0 !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-slate-600, .text-gray-600):not([style*="background"]) {
+    color: #cbd5e1 !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-slate-500, .text-slate-400, .text-gray-500, .text-gray-400):not([style*="background"]) {
+    color: #94a3b8 !important;
+  }
+
+  /* テーブル見出し・ホバー行 */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView thead,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView th {
+    background-color: #0f172a !important;
+    color: #cbd5e1 !important;
+    border-color: #334155 !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) #scheduleView tbody tr:hover,
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.hover\:bg-slate-50:hover, .hover\:bg-slate-100:hover, .hover\:bg-white:hover) {
+    background-color: rgba(51, 65, 85, 0.55) !important;
+  }
+
+  /* フォーム入力欄（日付ピッカー含む） */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(input[type="text"], input[type="date"], input[type="search"], textarea, select) {
+    background-color: #0f172a !important;
+    color: #f1f5f9 !important;
+    border-color: #475569 !important;
+    color-scheme: dark;
+  }
+
+  /* パステルカラー背景・アクセント色（土日・祝日・休み・バッジ等）のダーク対応 */
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-indigo-50, [class*="bg-indigo-50/"]) {
+    background-color: rgba(99, 102, 241, 0.18) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) .bg-indigo-100 {
+    background-color: rgba(99, 102, 241, 0.28) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-indigo-100, .border-indigo-200, .border-indigo-300) {
+    border-color: rgba(99, 102, 241, 0.42) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-indigo-600, .text-indigo-700, .text-indigo-800) {
+    color: #a5b4fc !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-sky-50, [class*="bg-sky-50/"], .bg-blue-50) {
+    background-color: rgba(14, 165, 233, 0.16) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-sky-100, .bg-blue-100) {
+    background-color: rgba(14, 165, 233, 0.26) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-sky-200, .border-blue-200) {
+    border-color: rgba(56, 189, 248, 0.38) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-sky-600, .text-sky-700, .text-blue-600, .text-blue-700) {
+    color: #7dd3fc !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-rose-50, [class*="bg-rose-50/"], .bg-red-50) {
+    background-color: rgba(244, 63, 94, 0.16) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-rose-100, .bg-red-100) {
+    background-color: rgba(244, 63, 94, 0.26) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-rose-200, .border-rose-300, .border-red-200) {
+    border-color: rgba(251, 113, 133, 0.4) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-rose-500, .text-rose-600, .text-rose-700, .text-red-600) {
+    color: #fda4af !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-emerald-50, [class*="bg-emerald-50/"], .bg-green-50) {
+    background-color: rgba(16, 185, 129, 0.16) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-emerald-100, .bg-green-100) {
+    background-color: rgba(16, 185, 129, 0.26) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-emerald-200, .border-emerald-300) {
+    border-color: rgba(52, 211, 153, 0.4) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-emerald-600, .text-emerald-700, .text-green-600, .text-green-700) {
+    color: #6ee7b7 !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-amber-50, .bg-yellow-50) {
+    background-color: rgba(245, 158, 11, 0.16) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-amber-100, .bg-yellow-100) {
+    background-color: rgba(245, 158, 11, 0.26) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.border-amber-200, .border-amber-300) {
+    border-color: rgba(251, 191, 36, 0.4) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-amber-600, .text-amber-700, .text-amber-800) {
+    color: #fcd34d !important;
+  }
+
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-purple-50, .bg-violet-50, .bg-pink-50) {
+    background-color: rgba(168, 85, 247, 0.16) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.bg-purple-100, .bg-violet-100, .bg-pink-100) {
+    background-color: rgba(168, 85, 247, 0.26) !important;
+  }
+  :is(html.dark, body.dark, html.dark-mode, body.dark-mode) :is(#scheduleView, #eventModal, #importModal, #consistencyModal, #backupModal) :is(.text-purple-600, .text-purple-700, .text-violet-600, .text-violet-700, .text-pink-600, .text-pink-700) {
+    color: #d8b4fe !important;
+  }
+
   @media (max-width: 768px) {
     #scheduleView table th:nth-child(1),
     #scheduleView table td:nth-child(1) { width: 64px !important; }
@@ -72081,23 +73060,29 @@ function updateSessionOptions() {
 
   // ▼▼▼ 閲覧専用モード（WEB公開時）判定 ▼▼▼
   function isScheduleReadOnly() {
+    // 1. グローバル変数（let / const / var / window いずれの宣言形式にも対応）
+    try {
+      if (typeof isReadOnlyMode !== 'undefined' && isReadOnlyMode) return true;
+      if (typeof isWebFetchMode !== 'undefined' && isWebFetchMode) return true;
+    } catch (e) {}
     if (typeof window.isReadOnlyMode !== 'undefined' && window.isReadOnlyMode) return true;
     if (typeof window.isWebFetchMode !== 'undefined' && window.isWebFetchMode) return true;
-    if (
-      document.body.classList.contains('read-only') ||
-      document.body.classList.contains('read-only-mode') ||
-      document.body.classList.contains('readonly') ||
-      document.body.classList.contains('view-only')
-    ) {
+
+    // 2. html / body のクラス名判定
+    const rootClasses = [document.documentElement.className, document.body.className].join(' ');
+    if (/\b(?:read-only|read-only-mode|readonly|view-only|public-mode)\b/i.test(rootClasses)) {
       return true;
     }
+
+    // 3. URLパラメータ判定
     const params = new URLSearchParams(window.location.search);
     if (params.get('mode') === 'view' || params.get('readonly') === '1' || params.get('public') === '1') {
       return true;
     }
-    // データベース本体の .admin-only 要素が非表示になっていれば閲覧専用モードと判定
-    const sampleAdminEl = document.querySelector('#investigatorView .admin-only, #sessionView .admin-only, header .admin-only');
-    if (sampleAdminEl && window.getComputedStyle(sampleAdminEl).display === 'none') {
+
+    // 4. すでに .admin-only が非表示になっているか直接判定（最も確実）
+    const adminProbe = document.querySelector('#scheduleView .admin-only, .admin-only');
+    if (adminProbe && window.getComputedStyle(adminProbe).display === 'none') {
       return true;
     }
     return false;
@@ -72118,6 +73103,9 @@ function updateSessionOptions() {
         schView.querySelectorAll('.sch-readonly-hide').forEach((el) => {
           el.classList.remove('sch-readonly-hide');
         });
+        schView.querySelectorAll('[data-orig-hint-text]').forEach((el) => {
+          el.textContent = el.getAttribute('data-orig-hint-text');
+        });
         return;
       }
 
@@ -72130,11 +73118,10 @@ function updateSessionOptions() {
         }
       });
 
-      // 2. 「○日目の自動連番補正」（「自動連番補正」）のチェックボックス項目を非表示（※「予定がある日のみ表示」は残す）
+      // 2. 「○日目の自動連番補正」のチェックボックス項目を非表示（※「予定がある日のみ表示」は絶対に残す）
       schView.querySelectorAll('label, span, div').forEach((el) => {
         const txt = (el.textContent || '').replace(/\s+/g, '');
         if (!txt.includes('自動連番補正') || txt.length > 35) return;
-        // 「予定がある日のみ表示」など他のコントロールを巻き込まないよう確認
         if (txt.includes('予定がある日のみ表示')) return;
 
         const labelWrapper = el.closest('label');
@@ -72145,7 +73132,19 @@ function updateSessionOptions() {
         }
       });
 
-      // 3. 一覧表の「操作」列（th および各行の対応 td）を確実に非表示
+      // 3. 編集向けのタグ案内文を閲覧向けテキストに差し替え
+      schView.querySelectorAll('span, p, div').forEach((el) => {
+        if (el.children.length > 0) return;
+        const txt = (el.textContent || '').trim();
+        if (txt.includes('予定をクリックしてタグを設定すると')) {
+          if (!el.hasAttribute('data-orig-hint-text')) {
+            el.setAttribute('data-orig-hint-text', txt);
+          }
+          el.textContent = '※ タグをクリックすると絞り込めます';
+        }
+      });
+
+      // 4. 一覧表の「操作」列（th および各行の対応 td）を確実に非表示
       schView.querySelectorAll('table').forEach((table) => {
         const headerCells = Array.from(table.querySelectorAll('thead th, tr:first-child th'));
         const actionColIndices = [];
@@ -72168,7 +73167,7 @@ function updateSessionOptions() {
         }
       });
 
-      // 4. 編集系モーダルが開いていたら強制的に閉じる
+      // 5. 編集系モーダルが開いていたら強制的に閉じる
       ['eventModal', 'importModal', 'consistencyModal', 'backupModal'].forEach((modalId) => {
         const m = document.getElementById(modalId);
         if (m && !m.classList.contains('hidden')) {
@@ -72652,10 +73651,11 @@ function updateSessionOptions() {
 
   // 閲覧専用モード状態の監視・同期（月切り替えや一覧⇔カレンダー再描画時にも自動適用）
   syncScheduleReadOnlyLock();
-  const bodyLockObserver = new MutationObserver(() => {
+  const rootLockObserver = new MutationObserver(() => {
     syncScheduleReadOnlyLock();
   });
-  bodyLockObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+  rootLockObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['class'] });
+  rootLockObserver.observe(document.body, { attributes: true, attributeFilter: ['class'] });
 
   const schViewEl = document.getElementById('scheduleView');
   if (schViewEl) {
@@ -72674,9 +73674,11 @@ function updateSessionOptions() {
     document.addEventListener('DOMContentLoaded', () => {
       syncScheduleReadOnlyLock();
       setTimeout(syncScheduleReadOnlyLock, 200);
+      setTimeout(syncScheduleReadOnlyLock, 800);
     });
   } else {
     setTimeout(syncScheduleReadOnlyLock, 200);
+    setTimeout(syncScheduleReadOnlyLock, 800);
   }
 
   // モーダル内のタグ候補描画を監視して削除（×）ボタンを自動付与
@@ -72738,7 +73740,6 @@ function updateSessionOptions() {
       }
 
       // B. 閲覧専用モード（WEB公開時）の編集・管理操作だけをピンポイントでブロック
-      // （「一覧表⇔カレンダー」「月移動」「予定がある日のみ表示」「タグ絞り込み」「検索」は自由に操作可能）
       const schView = document.getElementById('scheduleView');
       if (schView && schView.contains(e.target) && isScheduleReadOnly()) {
         const clickedBtn = e.target.closest ? e.target.closest('button, a') : null;
